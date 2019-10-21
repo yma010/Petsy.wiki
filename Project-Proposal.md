@@ -33,7 +33,7 @@ This application is tackled by implementing the MERN stack (consisting of MongoD
 - Build skeleton React site
 - Build database
 - User authentication
-- Test collectin of data with Postman
+- Test collection of data with Postman
 - Begin frontend
 - Build session forms
 - Build pet index
