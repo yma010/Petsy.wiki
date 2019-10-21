@@ -25,7 +25,7 @@ This application is tackled by implementing the MERN stack (consisting of MongoD
 
 **Frontend: ** React/Node.js 
 
-##Group Members and Work Breakdown
+## Group Members and Work Breakdown
 
 **Destiny Rose, Marvin Ma, Chris Fong
 **
