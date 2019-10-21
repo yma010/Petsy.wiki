@@ -2,10 +2,10 @@
 
 *An app to adopt or sponsor pets* (Placeholder, kind of repeating the overview)
 
-### Overview
+## Overview
 Petsy is an app built to handle the adoption or sponsorships of pets at the click of a button. 
 
-##Functionality and MVP
+## Functionality and MVP
 - User authorization: Sign up, Login and Log out
 - Add or edit animal listings 
 - Show index of animal listings
@@ -14,7 +14,7 @@ Petsy is an app built to handle the adoption or sponsorships of pets at the clic
 - Search functionality of specific animals
 - Production README 
 
-###Bonus features
+### Bonus features
 - Different categories of pets for quick searching
 - Favorites
 
