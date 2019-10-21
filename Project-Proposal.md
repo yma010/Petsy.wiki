@@ -27,8 +27,7 @@ This application is tackled by implementing the MERN stack (consisting of MongoD
 
 ## Group Members and Work Breakdown
 
-** Destiny Rose, Marvin Ma, Chris Fong
-**
+**Destiny Rose, Marvin Ma, Chris Fong**
 
 - Build skeleton React site
 - Build database
