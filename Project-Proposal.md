@@ -33,12 +33,15 @@ This application is tackled by implementing the MERN stack (consisting of MongoD
 - Build database
 - User authentication
 - Test collection of data with Postman
+- Add routes
 - Begin frontend
 - Build session forms
 - Build pet index
 - Implement wallet system
 - Add methods to fetch data for users
 - Add methods to fetch data for pets
+- Add methods to add pet listings
+- Add methods to edit pet listings
 - Build shopping kennel
 - Build commenting system
 - Add search capability to Web application
