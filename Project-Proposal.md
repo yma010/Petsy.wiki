@@ -23,7 +23,7 @@ This application is tackled by implementing the MERN stack (consisting of MongoD
 
 **Backend:** MongoDB/Express
 
-**Frontend: ** React/Node.js 
+**Frontend:** React/Node.js 
 
 ## Group Members and Work Breakdown
 
